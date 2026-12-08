@@ -72,18 +72,14 @@ Depict is an AI-assisted merchandising platform for e-commerce brands, headquart
 
 Everything profiled for Depict is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/depict/](https://apis.io/providers/depict/)** — or go straight to one of the APIs or properties below.
 
-### APIs (35)
+### APIs (32)
 
 - [Depict Ab Test API](https://apis.io/apis/depict/depict-ab-test-api/) — The Ab Test API from Depict — 2 operation(s) for ab test.
 - [Depict Analytics API](https://apis.io/apis/depict/depict-analytics-api/) — The Analytics API from Depict — 1 operation(s) for analytics.
 - [Depict Boost Bury API](https://apis.io/apis/depict/depict-boost-bury-api/) — The Boost Bury API from Depict — 3 operation(s) for boost bury.
 - [Depict Brand Features API](https://apis.io/apis/depict/depict-brand-features-api/) — The Brand Features API from Depict — 3 operation(s) for brand features.
-- [Depict Catalog Push API (v0) API](https://apis.io/apis/depict/depict-catalog-push-api-v0-api/) — The Catalog Push API (v0) API from Depict — 6 operation(s) for catalog push api (v0).
-- [Depict Collections API](https://apis.io/apis/depict/depict-collections-api/) — The Collections API from Depict — 25 operation(s) for collections.
 - [Depict Dashboard API](https://apis.io/apis/depict/depict-dashboard-api/) — The Dashboard API from Depict — 2 operation(s) for dashboard.
-- [Depict Events (v2) API](https://apis.io/apis/depict/depict-events-v2-api/) — The Events (v2) API from Depict — 3 operation(s) for events (v2).
 - [Depict Instagram API](https://apis.io/apis/depict/depict-instagram-api/) — The Instagram API from Depict — 4 operation(s) for instagram.
-- [Depict Listing (v2) API](https://apis.io/apis/depict/depict-listing-v2-api/) — The Listing (v2) API from Depict — 1 operation(s) for listing (v2).
 - [Depict Listing (v3) API](https://apis.io/apis/depict/depict-listing-v3-api/) — The Listing (v3) API from Depict — 5 operation(s) for listing (v3).
 - [Depict Media API](https://apis.io/apis/depict/depict-media-api/) — The Media API from Depict — 2 operation(s) for media.
 - [Depict Merchant API](https://apis.io/apis/depict/depict-merchant-api/) — The merchant API from Depict — 6 operation(s) for merchant.
@@ -91,24 +87,25 @@ Everything profiled for Depict is published on APIs.io rather than in this repos
 - [Depict Merchants API](https://apis.io/apis/depict/depict-merchants-api/) — The Merchants API from Depict — 2 operation(s) for merchants.
 - [Depict Multi Store API](https://apis.io/apis/depict/depict-multi-store-api/) — The multi-store API from Depict — 7 operation(s) for multi-store.
 - [Depict Onboarding API](https://apis.io/apis/depict/depict-onboarding-api/) — The Onboarding API from Depict — 3 operation(s) for onboarding.
-- [Depict Other (v3) API](https://apis.io/apis/depict/depict-other-v3-api/) — The Other (v3) API from Depict — 3 operation(s) for other (v3).
 - [Depict Product Funnel Metrics API](https://apis.io/apis/depict/depict-product-funnel-metrics-api/) — The Product Funnel Metrics API from Depict — 1 operation(s) for product funnel metrics.
 - [Depict Product Images API](https://apis.io/apis/depict/depict-product-images-api/) — The Product Images API from Depict — 2 operation(s) for product images.
 - [Depict Product Metrics API](https://apis.io/apis/depict/depict-product-metrics-api/) — The Product Metrics API from Depict — 4 operation(s) for product metrics.
 - [Depict Products API](https://apis.io/apis/depict/depict-products-api/) — The Products API from Depict — 6 operation(s) for products.
 - [Depict Published Collections API](https://apis.io/apis/depict/depict-published-collections-api/) — The Published Collections API from Depict — 3 operation(s) for published collections.
-- [Depict Recommendations (v2) API](https://apis.io/apis/depict/depict-recommendations-v2-api/) — The Recommendations (v2) API from Depict — 4 operation(s) for recommendations (v2).
-- [Depict Recommendations (v3) API](https://apis.io/apis/depict/depict-recommendations-v3-api/) — The Recommendations (v3) API from Depict — 1 operation(s) for recommendations (v3).
 - [Depict Search Metrics API](https://apis.io/apis/depict/depict-search-metrics-api/) — The Search Metrics API from Depict — 1 operation(s) for search metrics.
-- [Depict Search (v2) API](https://apis.io/apis/depict/depict-search-v2-api/) — The Search (v2) API from Depict — 4 operation(s) for search (v2).
-- [Depict Search (v3) API](https://apis.io/apis/depict/depict-search-v3-api/) — The Search (v3) API from Depict — 3 operation(s) for search (v3).
-- [Depict Settings API](https://apis.io/apis/depict/depict-settings-api/) — The Settings API from Depict — 12 operation(s) for settings.
 - [Depict Shopify API](https://apis.io/apis/depict/depict-shopify-api/) — The Shopify API from Depict — 3 operation(s) for shopify.
 - [Depict Shopify Collection Template API](https://apis.io/apis/depict/depict-shopify-collection-template-api/) — The Shopify Collection Template API from Depict — 4 operation(s) for shopify collection template.
 - [Depict Tracking API](https://apis.io/apis/depict/depict-tracking-api/) — The tracking API from Depict — 2 operation(s) for tracking.
 - [Depict Translations API](https://apis.io/apis/depict/depict-translations-api/) — The translations API from Depict — 1 operation(s) for translations.
 - [Depict Users API](https://apis.io/apis/depict/depict-users-api/) — The Users API from Depict — 1 operation(s) for users.
 - [Depict Vitals API](https://apis.io/apis/depict/depict-vitals-api/) — The Vitals API from Depict — 1 operation(s) for vitals.
+- [Depict Events API](https://apis.io/apis/depict/depict-events-api/) — The Events API from Depict — 3 operation(s) for events.
+- [Depict Markets API](https://apis.io/apis/depict/depict-markets-api/) — The Markets API from Depict — 2 operation(s) for markets.
+- [Depict Product Listing API](https://apis.io/apis/depict/depict-product-listing-api/) — The Product Listing API from Depict — 3 operation(s) for product listing.
+- [Depict Recommendations API](https://apis.io/apis/depict/depict-recommendations-api/) — The Recommendations API from Depict — 6 operation(s) for recommendations.
+- [Depict Search API](https://apis.io/apis/depict/depict-search-api/) — The Search API from Depict — 7 operation(s) for search.
+- [Depict Collections API](https://apis.io/apis/depict/depict-collections-api/) — The Collections API from Depict — 25 operation(s) for collections.
+- [Depict Settings API](https://apis.io/apis/depict/depict-settings-api/) — The Settings API from Depict — 12 operation(s) for settings.
 
 ### Published properties
 
@@ -125,6 +122,43 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Depict Agentic Access](https://apis.io/agentic-access/depict/depict-agentic-access/)
+
+#### JSON Schema (85)
+
+The data models the API reads and writes.
+
+- [AbTestMetrics](https://apis.io/schemas/depict/depict-ab-test-metrics/)
+- [BaseSearchRequestV2](https://apis.io/schemas/depict/depict-base-search-request-v2/)
+- [BaseSearchRequestV3](https://apis.io/schemas/depict/depict-base-search-request-v3/)
+- [Body_upload_media__merchant_id__upload_post](https://apis.io/schemas/depict/depict-body-upload-media-merchant-id-upload-post/)
+- [BoostBuryRuleWithId](https://apis.io/schemas/depict/depict-boost-bury-rule-with-id/)
+- [BrandFeatureUpdateRequest](https://apis.io/schemas/depict/depict-brand-feature-update-request/)
+- [CategoryRecommendRequest](https://apis.io/schemas/depict/depict-category-recommend-request/)
+- [CollectionAnalyticsDetail](https://apis.io/schemas/depict/depict-collection-analytics-detail/)
+- [CollectionDetail](https://apis.io/schemas/depict/depict-collection-detail/)
+- [CollectionMappingUpdateRequest](https://apis.io/schemas/depict/depict-collection-mapping-update-request/)
+- [CollectionSaveRequest](https://apis.io/schemas/depict/depict-collection-save-request/)
+- [CollectionTemplate](https://apis.io/schemas/depict/depict-collection-template/)
+- [ColumnSettings](https://apis.io/schemas/depict/depict-column-settings/)
+- [CreatePublishedCollectionRequest](https://apis.io/schemas/depict/depict-create-published-collection-request/)
+- [DynamicListProductsResult](https://apis.io/schemas/depict/depict-dynamic-list-products-result/)
+- [DynamicStatusConfig](https://apis.io/schemas/depict/depict-dynamic-status-config/)
+- [Event](https://apis.io/schemas/depict/depict-event/)
+- [GeneralRecommendRequest](https://apis.io/schemas/depict/depict-general-recommend-request/)
+- [GenerateConclusionRequest](https://apis.io/schemas/depict/depict-generate-conclusion-request/)
+- [GetAutoHideSettingsResult](https://apis.io/schemas/depict/depict-get-auto-hide-settings-result/)
+- [GetCollectionTemplatesResponse](https://apis.io/schemas/depict/depict-get-collection-templates-response/)
+- [GetDashboardStatsRequest](https://apis.io/schemas/depict/depict-get-dashboard-stats-request/)
+- [GetDashboardStatsResponse](https://apis.io/schemas/depict/depict-get-dashboard-stats-response/)
+- [GetDisplaysRequestV3](https://apis.io/schemas/depict/depict-get-displays-request-v3/)
+- [GetMediaInfoNodeMediaImage](https://apis.io/schemas/depict/depict-get-media-info-node-media-image/)
+- …and 60 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Depict Context](https://apis.io/jsonld/depict/depict-context/)
 
 #### Collections (35)
 
@@ -163,6 +197,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Depict Storefront Overlay](https://apis.io/overlays/depict/depict-storefront-overlay/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Depict API Rules](https://apis.io/rules/depict/depict-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -176,11 +216,18 @@ The permissions the API asks for.
 
 - [Depict Scopes](https://apis.io/scopes/depict/depict-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Depict Plans Pricing](https://apis.io/plans/depict/depict-plans-pricing/)
+- [Depict Price Estimates](https://apis.io/plans/depict/depict-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Depict Finops](https://apis.io/finops/depict/depict-finops/)
 
 ## Where to find this API
 
@@ -201,18 +248,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
-| Contract quality | 43.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 26.3 |
+| Contract quality | 50.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 61.3 |
-| Access clarity | 63.2 |
+| Access clarity | 70.2 |
 
-**Agent readiness 30.0** — agent-ready
+**Agent readiness 29.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -237,8 +284,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/depict/](https://apis.io/providers/depict/).
 
