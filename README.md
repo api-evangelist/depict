@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Depict is an AI-assisted merchandising platform for e-commerce brands, headquartered in Stockholm, Sweden and backed by Slow Ventures and Y Combinator. Depict helps fashion and lifestyle retailers curate visual merchandising, hybrid AI-plus-keyword site search, and personalized product recommendations across their storefronts, automating routine merchandising and optimization while keeping brand rules intact. For developers, Depict exposes a public Storefront API (served from api.depict.ai) that returns search results, query suggestions, product listings, and recommendations and accepts tracking events, plus an Auth0-protected Portal API and a Lite API that power the merchant portal and the Depict Lite Shopify app. The platform integrates with Shopify, Centra, WooCommerce, and headless/composable storefronts through JavaScript and React UI libraries as well as direct REST API access.
+Depict provides AI‑driven visual merchandising, site search and product recommendation services for e‑commerce brands. Based in Stockholm, Sweden, the platform helps fashion and lifestyle retailers curate visual merchandising, automate routine optimization, and deliver personalized search results across Shopify, Centra, WooCommerce and headless storefronts. Its public Storefront API (api.depict.ai) offers search, query suggestions, product listings and tracking events, while additional APIs power merchant portals and the Depict Lite Shopify app. Depict integrates via Java‑Script, React UI libraries and direct REST endpoints, enabling brands to maintain brand rules while scaling their online merchandising experience.
 
 **Areas:** Company · E-Commerce · Merchandising · Product Recommendations · Search · Personalization · Artificial Intelligence · Retail · Fashion · Shopify
 
@@ -104,8 +104,8 @@ Everything profiled for Depict is published on APIs.io rather than in this repos
 - [Depict Product Listing API](https://apis.io/apis/depict/depict-product-listing-api/) — The Product Listing API from Depict — 3 operation(s) for product listing.
 - [Depict Recommendations API](https://apis.io/apis/depict/depict-recommendations-api/) — The Recommendations API from Depict — 6 operation(s) for recommendations.
 - [Depict Search API](https://apis.io/apis/depict/depict-search-api/) — The Search API from Depict — 7 operation(s) for search.
-- [Depict Collections API](https://apis.io/apis/depict/depict-collections-api/) — The Collections API from Depict — 25 operation(s) for collections.
-- [Depict Settings API](https://apis.io/apis/depict/depict-settings-api/) — The Settings API from Depict — 12 operation(s) for settings.
+- [Depict Collections API](https://apis.io/apis/depict/depict-collections-api/) — The Collections API from Depict, for collections.
+- [Depict Settings API](https://apis.io/apis/depict/depict-settings-api/) — The Settings API from Depict, for settings.
 
 ### Published properties
 
